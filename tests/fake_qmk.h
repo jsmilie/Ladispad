@@ -20,3 +20,9 @@ uint32_t timer_elapsed32(uint32_t since);
 void     raw_hid_send(uint8_t *data, uint8_t length);
 #define KEYLOC_ENCODER_CW 253
 #define KEYLOC_ENCODER_CCW 252
+
+typedef uint16_t matrix_row_t;
+uint8_t      matrix_scan(void);
+matrix_row_t matrix_get_row(uint8_t row);
+void         wait_ms(uint32_t ms);
+void         eeconfig_disable(void);

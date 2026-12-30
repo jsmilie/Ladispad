@@ -52,10 +52,11 @@ The Vial keymap lets a PC app draw on the OLED. [AppKeys](https://github.com/jsm
 
 - `ladis_vial_screen.hex` is the ready-made firmware. `ladis_vial.hex` is the older one without screen support.
 - **Save your layout in Vial first (File > Save current layout).** Flashing can reset it.
+- To reset the layout to the firmware's default, hold Key 1 and Key 7 (top left and bottom left) while plugging in the pad. This also clears macros.
 - Without an app the logo shows for a minute after the last key press, then the screen turns off to protect the OLED.
 - The messages are described in `keymaps/vial/screen.h`.
 - To build it, copy this repo to `keyboards/ladis` in vial-qmk and run `make ladis:vial`. The included file was built with vial-qmk from September 2022.
-- `sh tests/run.sh` in QMK MSYS checks the screen code on the PC.
+- `sh tests/run.sh` in QMK MSYS checks the screen and reset code on the PC.
 
 ## 📷 Images:
 
